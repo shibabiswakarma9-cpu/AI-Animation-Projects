@@ -1,4 +1,4 @@
-# AI-Animation-ProjectsAI Animation Projects
+#Ai Animation Projects
 
 Welcome to AI Animation Projects!
 
